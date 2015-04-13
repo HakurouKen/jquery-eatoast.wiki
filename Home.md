@@ -5,7 +5,7 @@ jQuery-eatoast is a jQuery plugin provides android-like toast message.
 
 Basic Example
 =====
-You can init a toast by only pass a string , like this:
+You can init a toast by only passing a string , like this:
 
     $.toast.show("This is a toast example");
 
@@ -26,12 +26,12 @@ You can use them simply like this:
     // a danger toast
     $.toast.danger('This is very dangerous!!');
     // an info toast
-    $.toast.info('Don\'t worry, this is just a info.');
+    $.toast.info('Don\'t worry, this is just an info.');
 
 
 Configure
 =====
-If you are not satisfied with the style, you can change the default configuration to your special use case. Here is a example:
+If you are not satisfied with the style, you can change the default configuration to your special use case. Here is an example:
 
     $.toast.show({
         text: 'This is a custom toast',
@@ -47,7 +47,7 @@ If you are not satisfied with the style, you can change the default configuratio
 
 #### duration
 **```default: 3000```**
-How long the toast stay (ms).
+How long will the toast stay (ms).
 
 #### text
 **```default: ''```**
@@ -55,8 +55,7 @@ The text shown.
 
 #### container
 **```default: document.body ```**
-The container of the toast. If you change the container, make sure it it visible and has the right height. All the position calculate is based on this container.
-
+The container of the toast. If you change the container, make sure it is visible and has the right height. All the position caculation is based on this container.
 
 #### color
 **```default: '#333' ```**
@@ -72,7 +71,7 @@ The toast boader's css value.
 
 #### style
 **```default:''```**
-The class you want to add on the toast. _If this value is true,the params ```color/background/border``` will be ignored._
+The class you want to add to the toast. _If this value is true,the params ```color/background/border``` will be ignored._
 
 #### autoclose
 **```default:true```**
@@ -88,11 +87,11 @@ The width of the toast, if you want to keep it in a single line, just keep it au
 
 #### animate
 **```default:fade```**
-Two types of animate is supported: ```fade``` and ```slide```. Other values will fall back to ```fade```.
+Two types of animate are supported: ```fade``` and ```slide```. Other values will fall back to ```fade```.
 
 #### align
 **```default:top```**
-You can change whether the toast appear from the ```bottom``` or the ```top```. Any invalid key will be regarded as ```top```.
+You can change whether the toast appears from the ```bottom``` or the ```top```. Any invalid key will be regarded as ```top```.
 
 #### speed
 **```default:'fast'```**
